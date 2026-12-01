@@ -38,12 +38,14 @@ One open market for everything real estate, built one layer at a time. No real m
 ## Phase 5: Real estate services and AI <mark style="color:blue;">· Planned</mark>
 
 * Property management, legal and maintenance help booked in the app, and insurance from licensed partners.
+* AI agents that draft and review agreements, so both sides start from clear, fair terms.
 * AI-assisted dispute resolution: mediation and case preparation, with people making the final call.
-* AI matching of homes to renters' and buyers' preferences.
+* AI matching of homes to renters' and buyers' preferences, and property insights.
 
 ## Phase 6: Market insights and expansion <mark style="color:blue;">· Planned</mark>
 
 * **Market insights for builders**: where homes are wanted, from the market's own record, starting with student housing near campuses.
 * **Bring your own property**: owners open homes they already have to investors as shares.
-* Chain abstraction, so users can pay from other blockchains.
+* **Multichain**: deposits and withdrawals from other chains through NEAR Intents (already built into the wallet, switching on at mainnet), then payments and assets from other chains through chain abstraction and chain signatures.
+* **Privacy**: zero-knowledge proofs to keep personal data private while deals stay verifiable.
 * Expansion city by city across Nigeria and Africa.

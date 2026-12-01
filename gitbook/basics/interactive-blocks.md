@@ -152,6 +152,12 @@ Payments settle in dollar stablecoins (USDC and USDT, NEP-141), so amounts keep 
 * **Multi-signature governance.** Admin actions need several council members.
 * **Audit before real money.** Contracts are unit-tested and exercised end to end on the test network; an independent security audit is complete before mainnet.
 
-## Planned: chain abstraction and chain signatures
+## Multichain: NEAR Intents, chain abstraction and chain signatures
 
-Through NEAR's chain abstraction and chain signatures, Sheda Solutions plans to let users pay from, and hold assets on, other blockchains, while deals continue to settle under the same contracts and rules.
+* **NEAR Intents (built, switching on at mainnet).** The wallet's Deposit and Withdraw already include cross-chain transfers through NEAR Intents: users bring funds in from chains such as Ethereum, Solana, Bitcoin and BSC, or send them out, with a live quote and status. NEAR Intents has no test network, so the option is shown but disabled during early access.
+* **Chain abstraction and chain signatures (planned).** Users will pay from, and hold assets on, other blockchains directly, while deals continue to settle under the same contracts and rules.
+
+## Future: AI agents and privacy
+
+* **AI agents** to draft and review agreements, match people to homes, and help resolve disputes faster, with people making the final call.
+* **Zero-knowledge proofs** to keep personal data private while deals stay verifiable on chain.
