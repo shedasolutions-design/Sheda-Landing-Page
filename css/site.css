@@ -573,3 +573,35 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .footer-top { grid-template-columns: 1fr 1fr 1fr; gap: 28px 12px; }
   .footer-about { grid-column: 1 / -1; }
 }
+
+/* ===== Phones, part 2: the remaining home sections (About and Contact are left as they were) ===== */
+@media (max-width: 640px) {
+  /* How it works: steps beside the phone picture */
+  .how-grid { grid-template-columns: 1.3fr .7fr; gap: 12px; align-items: start; }
+  .how-grid > div:first-child { display: contents; }
+  .how-grid .section-head { grid-column: 1 / -1; }
+  .how-grid .tabs { grid-column: 1 / -1; margin-top: 18px; }
+  .how-grid .tab-panel { grid-column: 1; }
+  .how-visual { order: 0; grid-column: 2; grid-row: 3; align-self: center; }
+  .how-visual img { max-width: 100%; }
+  .how-grid .steps { gap: 8px; }
+  .step { gap: 8px; padding: 10px; }
+  .step-num { width: 26px; height: 26px; font-size: 13px; }
+  .step h3 { font-size: 14px; }
+  .step p { font-size: 12px; line-height: 1.45; }
+
+  /* Collections: example project card smaller and centred */
+  .invest-grid { gap: 24px; }
+  .example-panel { max-width: 300px; padding: 14px; }
+  .example-body { padding: 14px; }
+  .example-meta, .example-facts { font-size: 12.5px; }
+  .example-photo { aspect-ratio: 2 / 1; }
+  .example-meta li { padding: 0 8px; }
+  .example-body h3 { font-size: 16px; }
+  .example-meta { gap: 4px 10px; margin-top: 6px; }
+  .example-row { margin-top: 10px; align-items: center; }
+  .example-row b { font-size: 15px; }
+  .example-row b span { font-size: 12px; }
+  .example-row .funded { font-size: 12px; white-space: nowrap; }
+  .example-facts { margin-top: 10px; }
+}
