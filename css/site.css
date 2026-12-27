@@ -484,3 +484,92 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ===== Phones: keep the laptop look, compact =====
+   Only for screens 640px wide or less. The laptop and tablet views are untouched. */
+@media (max-width: 640px) {
+  /* Hero: headline, buttons and the phone screens all in the first screen */
+  .hero { padding: 18px 0 0; }
+  .hero-grid { gap: 14px; }
+  .hero h1 { font-size: 34px; line-height: 1.04; }
+  .hero .lead { font-size: 14px; line-height: 1.55; margin-top: 10px; max-width: 34ch; }
+  .hero-actions { flex-wrap: nowrap; gap: 8px; margin-top: 16px; }
+  .hero-actions .btn { width: auto; flex: 1; height: 44px; padding: 0 10px; font-size: 14px; }
+  .trust-row { flex-wrap: nowrap; gap: 8px; margin-top: 12px; font-size: 10.5px; letter-spacing: -.01em; white-space: nowrap; }
+  .trust-row li { gap: 3px; }
+  .trust-row svg { width: 11px; height: 11px; }
+  .hero-visual { margin: 6px auto 0; max-width: 330px; padding: 0 18px; box-sizing: content-box; }
+  .hero-visual > img { width: 100%; max-width: 330px; }
+  .float-card { display: flex; padding: 7px 10px; gap: 7px; border-radius: 12px; white-space: nowrap; box-shadow: 0 10px 24px rgba(18, 18, 22, .14); }
+  .float-card strong { font-size: 11px; }
+  .float-card span { font-size: 9.5px; }
+  .float-card .ico { width: 24px; height: 24px; border-radius: 7px; }
+  .float-card .ico svg { width: 14px; height: 14px; }
+  .float-escrow { left: 4px; top: 9%; }
+  .float-owner { right: 4px; top: auto; bottom: 16%; }
+
+  /* Every section: tighter spacing and type, so more of each section fits a screen */
+  .section { padding: 48px 0; }
+  .section-head { margin-bottom: 24px; }
+  .h2 { font-size: 26px; line-height: 1.15; }
+  .lead { font-size: 14.5px; line-height: 1.6; }
+
+  /* Card rows two across, as on a laptop */
+  .feature-strip { padding: 24px 0 0; }
+  .feature-strip ul, .compare, .pillars, .pillars.roles { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .feature-strip li { flex-direction: column; gap: 8px; padding: 14px; }
+  .feature-strip .ico { width: 34px; height: 34px; border-radius: 10px; }
+  .feature-strip .ico svg { width: 18px; height: 18px; }
+  .feature-strip strong { font-size: 14px; }
+  .feature-strip span { font-size: 12px; }
+  .compare-card { padding: 14px; }
+  .compare-card .old { font-size: 11.5px; gap: 6px; align-items: flex-start; }
+  .compare-card .old svg { width: 14px; height: 14px; }
+  .compare-card h3 { font-size: 14.5px; gap: 6px; margin-top: 10px; }
+  .compare-card h3 svg { width: 16px; height: 16px; }
+  .compare-card p { font-size: 12.5px; line-height: 1.5; }
+  .pillar { padding: 16px 14px; }
+  .pillar .ico { width: 36px; height: 36px; border-radius: 10px; }
+  .pillar .ico svg { width: 18px; height: 18px; }
+  .pillar h3 { margin-top: 12px; font-size: 15px; }
+  .pillars.roles .pillar h3 { margin-top: 0; }
+  .pillar p { font-size: 12.5px; line-height: 1.5; }
+
+  /* How it works */
+  .how-grid { gap: 24px; }
+  .how-visual img { max-width: 260px; }
+  .step { gap: 12px; padding: 14px; }
+  .step h3 { font-size: 15.5px; }
+  .step p { font-size: 13px; }
+
+  /* Collections: the three steps side by side */
+  .invest-steps { grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 20px; }
+  .invest-step { padding: 12px 10px; }
+  .invest-step .n { font-size: 10px; }
+  .invest-step h3 { font-size: 13.5px; }
+  .invest-step p { font-size: 11.5px; line-height: 1.45; }
+  .example-panel { max-width: 340px; }
+
+  /* Roadmap: two across */
+  .roadmap, .roadmap.roadmap-six { grid-template-columns: 1fr 1fr; gap: 18px 10px; }
+  .milestone .dot { width: 38px; height: 38px; font-size: 14px; }
+  .milestone .card { margin-top: 12px; padding: 14px 12px; height: calc(100% - 50px); }
+  .milestone h3 { font-size: 14.5px; }
+  .milestone p { font-size: 12.5px; }
+
+  /* FAQ and closing banner */
+  .faq-item summary { padding: 16px; font-size: 15px; }
+  .faq-item .answer { padding: 0 16px 16px; font-size: 14px; }
+  .cta-actions { flex-wrap: nowrap; gap: 8px; }
+  .cta-actions .btn { width: auto; flex: 1; padding: 0 10px; font-size: 14px; }
+}
+@media (max-width: 640px) {
+  .shield-note { font-size: 13px; line-height: 1.5; padding: 14px; gap: 10px; }
+  .invest-actions { gap: 12px; }
+  .example-body h3 { font-size: 18px; }
+  .example-row b { font-size: 18px; }
+}
+@media (max-width: 640px) {
+  .footer-top { grid-template-columns: 1fr 1fr 1fr; gap: 28px 12px; }
+  .footer-about { grid-column: 1 / -1; }
+}
